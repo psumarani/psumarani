@@ -18,7 +18,7 @@ I build practical security tools in Python and I'm learning web application and 
 | [Web Vulnerability Scanner](https://github.com/psumarani/WEBVULNERABILITYSCANNER) | Modular scanner: crawling, security headers, forms, cookies |
 | [Multi-threaded TCP Port Scanner](https://github.com/psumarani/Multi-threaded-TCP-Port-Scanner) | Concurrent port scanner with service detection, banner grabbing and reports |
 | [RAG Assistant Chatbot](https://github.com/psumarani/Rag-Assistant-Chatbot) | Document assistant using LangChain and Google Gemini |
-| [Privileged Cookies write-up](https://github.com/psumarani/Previlaged-cookies) | Cookie-based privilege escalation explained |
+| [Privileged Cookies write-up](https://github.com/psumarani/Privileged-Cookies) | Cookie-based privilege escalation explained |
 
 ## Tech
 
